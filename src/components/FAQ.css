@@ -1,0 +1,143 @@
+.faq-section {
+  background: #0e3a35;
+  padding: 80px 5%;
+  color: #fff;
+}
+
+.faq-container {
+  display: flex;
+  gap: 60px;
+  align-items: center;
+}
+
+/* LEFT IMAGE */
+.faq-image {
+  width: 45%;
+}
+
+.faq-image img {
+  width: 100%!important;
+  height: 500px!important;
+  border-radius: 16px;
+  object-fit: cover;
+}
+
+/* RIGHT CONTENT */
+.faq-content {
+  width: 55%;
+}
+
+.faq-badge {
+  display: inline-block;
+  background: #c6df3c;
+  color: #0e3a35;
+  padding: 6px 16px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+  margin-bottom: 15px;
+}
+
+.faq-content h2 {
+  font-size: 40px;
+  margin-bottom: 15px;
+}
+
+.faq-text {
+  color: #cbd6d4;
+  max-width: 420px;
+  margin-bottom: 20px;
+  line-height: 1.6;
+}
+
+.faq-btn {
+  background: #fff;
+  color: #0e3a35;
+  border: none;
+  padding: 12px 26px;
+  font-weight: 600;
+  border-radius: 4px;
+  cursor: pointer;
+  margin-bottom: 30px;
+}
+
+/* FAQ LIST */
+
+.faq-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.faq-item {
+  background: #123f3a;
+  border-radius: 8px;
+  overflow: hidden;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.faq-question {
+  padding: 18px 22px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-weight: 600;
+}
+
+.faq-question span {
+  font-size: 20px;
+}
+
+.faq-answer {
+  max-height: 0;
+  overflow: hidden;
+  padding: 0 22px;
+  color: #cfdedb;
+  line-height: 1.6;
+  transition: 0.4s ease;
+}
+
+.faq-item.active {
+  background: #0fa38b;
+}
+
+.faq-item.active .faq-answer {
+  max-height: 200px;
+  padding: 15px 22px 20px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+  .faq-container {
+    flex-direction: column;
+  }
+
+  .faq-image,
+  .faq-content {
+    width: 100%;
+  }
+
+  .faq-content h2 {
+    font-size: 28px;
+  }
+}
+.faq-image img {
+  width: 100%;
+  height: 220px;   /* reduced */
+  border-radius: 14px;
+  object-fit: cover;
+}
+.faq-question {
+  padding: 12px 18px;   /* reduced */
+  font-size: 15px;
+}
+.faq-item.active .faq-answer {
+  max-height: 120px;  /* reduced */
+  padding: 10px 18px 14px;
+  font-size: 14px;
+}
+.faq-list {
+  gap: 10px; /* instead of 15px */
+}

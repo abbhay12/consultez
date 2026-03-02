@@ -1,0 +1,308 @@
+.team-section {
+  padding: 80px 6%;
+  background: #fff;
+}
+
+.team-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.team-badge {
+  background: #c6df3c;
+  padding: 6px 16px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+  display: inline-block;
+  margin-bottom: 10px;
+}
+
+.team-header h2 {
+  font-size: 36px;
+  color: #0c2b23;
+  max-width: 500px;
+}
+
+.team-btn {
+  background: #c6df3c;
+  border: none;
+  padding: 12px 26px;
+  border-radius: 30px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.team-grid {
+  margin-top: 50px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+}
+
+/* Card */
+
+.team-card {
+  text-align: center;
+}
+
+.team-img-box {
+  position: relative;
+  overflow: hidden;
+  border-radius: 16px;
+}
+
+.team-img-box img {
+  width: 100%;
+  height: 320px;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.4s ease;
+}
+
+/* Overlay */
+
+.team-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(20, 60, 55, 0.85);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transition: 0.4s ease;
+}
+
+/* Icons box */
+
+.socials {
+  background: #ff5a1f;
+  padding: 10px 18px;
+  border-radius: 30px;
+  display: flex;
+  gap: 14px;
+  color: #fff;
+  font-weight: 600;
+  transform: translateY(20px);
+  transition: 0.4s ease;
+}
+
+/* Hover effect */
+
+.team-img-box:hover img {
+  transform: scale(1.05);
+}
+
+.team-img-box:hover .team-overlay {
+  opacity: 1;
+}
+
+.team-img-box:hover .socials {
+  transform: translateY(0);
+}
+
+.team-card h4 {
+  margin-top: 15px;
+  font-size: 18px;
+  color: #0c2b23;
+}
+
+.team-card p {
+  font-size: 14px;
+  color: #777;
+}
+
+/* Responsive */
+
+@media (max-width: 1100px) {
+  .team-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .team-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+  }
+
+  .team-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .team-header h2 {
+    font-size: 28px;
+  }
+}
+
+/* ================================================= */
+/* TEAM SECTION – MOBILE SAME TO SAME AS TEMPLATE */
+/* ================================================= */
+
+@media (max-width: 600px) {
+
+  /* HEADER – KEEP SIDE BY SIDE */
+  .team-header {
+    flex-direction: row;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .team-header h2 {
+    font-size: 28px;
+    line-height: 1.25;
+    max-width: 220px;
+  }
+
+  .team-header h2 br {
+    display: block; /* keep two-line title like template */
+  }
+
+  .team-btn {
+    padding: 10px 18px;
+    font-size: 13px;
+    white-space: nowrap;
+  }
+
+  /* GRID – 2 COLUMNS (KEY FIX) */
+  .team-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px!important;
+    padding-left: 20px!important;
+  }
+
+  /* IMAGE SIZE INCREASE */
+  .team-img-box img {
+    height: 260px !important; /* bigger image like screenshot */
+  }
+  .team-card {
+    height: 350px !important; /* reduce gap below cards */
+  }
+
+  /* TEXT */
+  .team-card h4 {
+    font-size: 16px;
+  }
+
+  .team-card p {
+    font-size: 13px;
+  }
+
+  /* OVERLAY ICONS – CENTERED & SMALLER */
+  .socials {
+    padding: 8px 14px;
+    font-size: 13px;
+    gap: 10px!important;
+  }
+}
+/* ======================================= */
+/* MOBILE – HEADING + NAME LINE FIX ONLY */
+/* ======================================= */
+
+@media (max-width: 600px) {
+
+  /* TOP HEADING ALIGNMENT FIX */
+  .team-header {
+    align-items: flex-start;
+  }
+
+  .team-badge {
+    margin-bottom: 6px;   /* tight spacing */
+  }
+
+  .team-header h2 {
+    margin: 0;
+    line-height: 1.25;
+  }
+
+  /* NAME + ROLE CLEAN LINE STACK */
+  .team-card h4 {
+    margin-top: 10px;
+    margin-bottom: 2px;   /* remove gap */
+    line-height: 1.2;
+  }
+
+  .team-card p {
+    margin-top: 0;
+    line-height: 1.2;
+  }
+}
+/* ================================================= */
+/* FINAL MOBILE OVERRIDE – FORCE CORRECT LAYOUT */
+/* ================================================= */
+
+@media (max-width: 600px) {
+
+  /* FORCE HEADER ROW (override earlier column rule) */
+  .team-header {
+    flex-direction: row !important;
+    align-items: center !important;
+    gap: 10px !important;
+  }
+
+  /* FORCE 2-COLUMN GRID (override earlier 1fr rule) */
+  .team-grid {
+    grid-template-columns: repeat(2, 1fr) !important;
+    align-items: start !important; /* stop card stretch */
+  }
+
+  /* FIX EXTRA SPACE IN CARD */
+  .team-card {
+    align-self: start !important;
+    height: auto !important;
+  }
+
+  /* IMAGE SIZE */
+  .team-img-box img {
+    height: 260px !important;
+  }
+
+  /* NAME + ROLE STRAIGHT LINE STACK */
+  .team-card h4 {
+    margin: 10px 0 2px 0 !important;
+    line-height: 1.2 !important;
+  }
+
+  .team-card p {
+    margin: 0 !important;
+    line-height: 1.2 !important;
+  }
+}
+/* ======================================= */
+/* TEAM HEADER – MOBILE START ALIGN FIX */
+/* ======================================= */
+
+@media (max-width: 600px) {
+
+  /* HEADER LAYOUT */
+  .team-header {
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: flex-start !important;
+    justify-content: space-between !important;
+    gap: 12px !important;
+  }
+
+  /* LEFT SIDE (BADGE + TITLE) */
+  .team-badge {
+    margin-bottom: 6px;
+  }
+
+  .team-header h2 {
+    font-size: 28px;
+    line-height: 1.25;
+    margin: 0;
+    text-align: left;
+  }
+
+  /* RIGHT SIDE BUTTON */
+  .team-btn {
+    margin-top: 4px;
+    padding: 10px 18px;
+    font-size: 13px;
+    white-space: nowrap;
+  }
+}

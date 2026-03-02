@@ -1,0 +1,122 @@
+.perf-section {
+  position: relative;
+  padding: 90px 8%;
+  background: url("../assets/css/image/growth-bg.jpg") center/cover no-repeat;
+  color: #fff;
+  overflow: hidden;
+}
+
+.perf-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(8, 40, 38, 0.85);
+}
+
+.perf-container {
+  position: relative;
+  z-index: 2;
+}
+
+.perf-badge {
+  background: #c6df3c;
+  color: #0c2b23;
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 12px;
+}
+
+.perf-left h2 {
+  margin-top: 18px;
+  font-size: 38px;
+  line-height: 1.2;
+}
+
+.perf-right {
+  position: absolute;
+  top: 0;
+  right: 0;
+}
+
+.perf-btn {
+  background: white;
+  color: #0c2b23;
+  border: none;
+  padding: 12px 22px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.perf-stats {
+  margin-top: 50px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px;
+}
+
+/* Stat cards */
+
+.perf-card {
+  text-align: center;
+}
+
+.perf-circle {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  background:
+    conic-gradient(#c6df3c calc(var(--percent) * 1%), #1f3f3a 0);
+  display: grid;
+  place-items: center;
+  margin: auto;
+  animation: perf-fill 1.5s ease forwards;
+}
+
+.perf-circle span {
+  background: #0c2b23;
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  font-weight: bold;
+}
+
+.perf-card h4 {
+  margin-top: 15px;
+}
+
+.perf-card p {
+  font-size: 13px;
+  color: #ccc;
+  margin-top: 8px;
+}
+
+/* Animation */
+
+@keyframes perf-fill {
+  from {
+    filter: brightness(0.7);
+    transform: scale(0.7);
+  }
+  to {
+    filter: brightness(1);
+    transform: scale(1);
+  }
+}
+
+/* Responsive */
+
+@media (max-width: 900px) {
+  .perf-left h2 {
+    font-size: 28px;
+  }
+
+  .perf-stats {
+    grid-template-columns: 1fr;
+  }
+
+  .perf-right {
+    position: static;
+    margin-top: 20px;
+  }
+}

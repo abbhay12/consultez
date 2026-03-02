@@ -1,0 +1,650 @@
+.site-footer {
+  background: #163f35;
+  color: #fff;
+  font-family: Arial, sans-serif;
+}
+
+.sf-container {
+  max-width: 1250px;
+  margin: auto;
+  padding: 0 20px;
+}
+
+/* ---------- TOP BAR ---------- */
+
+.sf-topbar {
+  border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+
+.sf-top-grid {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: 30px;
+  padding: 22px 0;
+}
+
+.sf-logo-box {
+  background: #c6df3c;
+  padding: 12px 18px;
+}
+
+.sf-logo-box img {
+  height: 35px;
+}
+
+.sf-news-title {
+  text-align: center;
+  font-size:28px;
+}
+
+.sf-news-form {
+  display: flex;
+  gap: 10px;
+}
+
+.sf-news-form input {
+  background: #0f332c;
+  border: 1px solid #255d51;
+  padding: 15px 84px;
+  color: #fff;
+  border-radius: 6px;
+}
+
+.sf-news-form button {
+  background: #c6df3c;
+  border: none;
+  padding: 20px 22px;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* ---------- MAIN ---------- */
+
+.sf-main {
+  position: relative;
+  padding: 70px 0;
+  overflow: hidden;
+}
+
+.sf-main-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: 70px;
+}
+
+.sf-left h2 {
+  font-size: 38px;
+  margin-bottom: 14px;
+}
+
+.sf-left p {
+  color: #cfd9d6;
+  margin-bottom: 22px;
+}
+
+.sf-left input {
+  padding: 12px 18px;
+  border-radius: 30px;
+  border: none;
+  width: 260px;
+  margin-bottom: 16px;
+  margin-right: 10px;
+}
+
+.sf-cta-btn {
+  background: #c6df3c;
+  border: none;
+  padding: 12px 30px;
+  border-radius: 30px;
+  font-weight: 600;
+  cursor: pointer;
+  right: 12px;
+
+}
+
+.sf-column h4 {
+  margin-bottom: 16px;
+}
+
+.sf-column ul {
+  list-style: none;
+  padding: 0;
+}
+
+.sf-column li {
+  margin-bottom: 11px;
+  color: #cfd9d6;
+}
+
+.sf-column p {
+  color: #cfd9d6;
+  line-height: 1.6;
+}
+
+.sf-contact-title {
+  margin-top: 26px;
+}
+
+.sf-phone {
+  font-weight: bold;
+}
+
+/* Globe */
+
+.sf-globe {
+  position: absolute;
+  right: -180px;
+  top: 50%;
+  width: 420px;
+  height: 420px;
+  border-radius: 50%;
+  border: 1px solid rgba(255,255,255,0.12);
+  transform: translateY(-50%);
+}
+
+/* ---------- BOTTOM ---------- */
+
+.sf-bottom {
+  border-top: 1px solid rgba(255,255,255,0.1);
+}
+
+.sf-bottom-grid {
+  padding: 22px 0;
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+}
+
+.sf-bottom p {
+  font-size: 14px;
+  color: #cfd9d6;
+}
+
+.sf-scroll-btn {
+  background: #c6df3c;
+  color: #000;
+  width: 38px;
+  height: 38px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+}
+
+.sf-socials {
+  text-align: right;
+}
+
+.sf-socials span {
+  width: 34px;
+  height: 34px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(255,255,255,0.12);
+  border-radius: 50%;
+  margin-left: 10px;
+}
+
+/* ---------- RESPONSIVE ---------- */
+
+@media (max-width: 1000px) {
+  .sf-main-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 700px) {
+
+  .sf-top-grid {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .sf-news-form {
+    justify-content: center;
+  }
+
+  .sf-main-grid {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .sf-left input {
+    width: 100%;
+  }
+
+  .sf-bottom-grid {
+    grid-template-columns: 1fr;
+    gap: 14px;
+    text-align: center;
+  }
+
+  .sf-socials {
+    text-align: center;
+  }
+
+  .sf-globe {
+    display: none;
+  }
+}
+/* ================================================= */
+/* FOOTER – MOBILE SAME TO SAME (NO DESKTOP EFFECT) */
+/* ================================================= */
+
+@media (max-width: 700px) {
+
+  /* ---------- TOP BAR ---------- */
+  .sf-top-grid {
+    gap: 18px;
+    padding: 26px 0;
+  }
+
+  .sf-logo-box {
+    margin: 0 auto;
+  }
+
+  .sf-news-title {
+    font-size: 26px;
+    margin-top: 8px;
+  }
+
+  .sf-news-form {
+    flex-direction: column;
+    gap: 14px;
+  }
+
+  .sf-news-form input {
+    width: 100%;
+    padding: 16px 18px;
+  }
+
+  .sf-news-form button {
+    width: 100%;
+    padding: 16px;
+  }
+
+  /* ---------- MAIN ---------- */
+  .sf-main {
+    padding: 55px 0 40px;
+  }
+
+  .sf-main-grid {
+    gap: 40px;
+  }
+
+  /* LEFT CONTENT */
+  .sf-left h2 {
+    font-size: 30px;
+    line-height: 1.3;
+  }
+
+  .sf-left p {
+    font-size: 15px;
+    margin-bottom: 26px;
+  }
+
+  .sf-left input {
+    width: 100%;
+    padding: 14px 18px;
+    margin-right: 0;
+  }
+
+  .sf-cta-btn {
+    width: 100%;
+    margin-top: 12px;
+    padding: 14px;
+  }
+
+  /* SERVICES + LOCATION */
+  .sf-column h4 {
+    font-size: 20px;
+    margin-bottom: 14px;
+  }
+
+  .sf-column li,
+  .sf-column p {
+    font-size: 15px;
+  }
+
+  /* ---------- BOTTOM ---------- */
+  .sf-bottom-grid {
+    gap: 16px;
+  }
+
+  .sf-scroll-btn {
+    margin: 8px auto;
+  }
+
+  .sf-socials span {
+    margin: 0 6px;
+  }
+}
+/* ================================================= */
+/* FOOTER – MOBILE SAME TO SAME (NO DESKTOP EFFECT) */
+/* ================================================= */
+
+@media (max-width: 700px) {
+
+  /* ---------- TOP BAR ---------- */
+  .sf-top-grid {
+    gap: 18px;
+    padding: 26px 0;
+  }
+
+  .sf-logo-box {
+    margin: 0 auto;
+  }
+
+  .sf-news-title {
+    font-size: 26px;
+    margin-top: 8px;
+  }
+
+  .sf-news-form {
+    flex-direction: column;
+    gap: 14px;
+  }
+
+  .sf-news-form input {
+    width: 100%;
+    padding: 16px 18px;
+  }
+
+  .sf-news-form button {
+    width: 100%;
+    padding: 16px;
+  }
+
+  /* ---------- MAIN ---------- */
+  .sf-main {
+    padding: 55px 0 40px;
+  }
+
+  .sf-main-grid {
+    gap: 40px;
+  }
+
+  /* LEFT CONTENT */
+  .sf-left h2 {
+    font-size: 30px;
+    line-height: 1.3;
+  }
+
+  .sf-left p {
+    font-size: 15px;
+    margin-bottom: 26px;
+  }
+
+  .sf-left input {
+    width: 100%;
+    padding: 14px 18px;
+    margin-right: 0;
+  }
+
+  .sf-cta-btn {
+    width: 100%;
+    margin-top: 12px;
+    padding: 14px;
+  }
+
+  /* SERVICES + LOCATION */
+  .sf-column h4 {
+    font-size: 20px;
+    margin-bottom: 14px;
+  }
+
+  .sf-column li,
+  .sf-column p {
+    font-size: 15px;
+  }
+
+  /* ---------- BOTTOM ---------- */
+  .sf-bottom-grid {
+    gap: 16px;
+  }
+
+  .sf-scroll-btn {
+    margin: 8px auto;
+  }
+
+  .sf-socials span {
+    margin: 0 6px;
+  }
+}
+/* ================================================= */
+/* FOOTER MOBILE – SERVICES / LOCATION / CONTACT FIX */
+/* ================================================= */
+
+@media (max-width: 700px) {
+
+  /* MAIN GRID – FORCE CLEAN STACK */
+  .sf-main-grid {
+    grid-template-columns: 1fr !important;
+    gap: 36px !important;
+    text-align: left !important;
+  }
+
+  /* LEFT BLOCK */
+  .sf-left {
+    text-align: left;
+  }
+
+  .sf-left h2 {
+    font-size: 28px;
+    line-height: 1.3;
+  }
+
+  .sf-left input,
+  .sf-cta-btn {
+    width: 100%;
+  }
+
+  /* SERVICES / LOCATION / CONTACT – SINGLE LINE BLOCKS */
+  .sf-column {
+    text-align: left;
+  }
+
+  .sf-column h4 {
+    font-size: 18px;
+    margin-bottom: 14px;
+  }
+
+  .sf-column ul {
+    padding-left: 0;
+  }
+
+  .sf-column li {
+    font-size: 15px;
+    margin-bottom: 10px;
+  }
+
+  .sf-column p {
+    font-size: 15px;
+    line-height: 1.6;
+  }
+
+  /* CONTACT SECTION SPACING */
+  .sf-contact-title {
+    margin-top: 22px;
+  }
+
+  /* BOTTOM BAR */
+  .sf-bottom-grid {
+    grid-template-columns: 1fr !important;
+    text-align: center;
+    gap: 14px;
+  }
+
+  .sf-scroll-btn {
+    margin: 10px auto;
+  }
+
+  .sf-socials {
+    text-align: center;
+  }
+}
+/* ================================================= */
+/* FOOTER – MOBILE SAME TO SAME AS TEMPLATE */
+/* ================================================= */
+
+@media (max-width: 700px) {
+
+  /* FORCE SINGLE COLUMN LAYOUT */
+  .sf-main-grid {
+    grid-template-columns: 1fr !important;
+    gap: 40px !important;
+    text-align: left !important;
+  }
+
+  /* LEFT CTA BLOCK */
+  .sf-left {
+    text-align: left;
+  }
+
+  .sf-left h2 {
+    font-size: 28px;
+    line-height: 1.3;
+  }
+
+  .sf-left input,
+  .sf-cta-btn {
+    width: 100%;
+  }
+
+  /* SERVICES / LOCATIONS / CONTACT */
+  .sf-column {
+    width: 100%;
+    text-align: left;
+  }
+
+  .sf-column h4 {
+    font-size: 18px;
+    margin-bottom: 14px;
+  }
+
+  .sf-column ul {
+    padding: 0;
+    margin: 0;
+  }
+
+  .sf-column li {
+    font-size: 15px;
+    margin-bottom: 12px;
+  }
+
+  .sf-column p {
+    font-size: 15px;
+    line-height: 1.6;
+  }
+
+  /* CONTACT BLOCK SPACING */
+  .sf-contact-title {
+    margin-top: 28px;
+  }
+
+  .sf-phone {
+    font-size: 16px;
+  }
+
+  /* BOTTOM BAR */
+  .sf-bottom-grid {
+    grid-template-columns: 1fr !important;
+    gap: 16px;
+    text-align: center;
+  }
+
+  .sf-scroll-btn {
+    margin: 12px auto;
+  }
+
+  .sf-socials {
+    text-align: center;
+  }
+}
+/* ================================================= */
+/* FOOTER MOBILE – FORCE TEMPLATE LAYOUT */
+/* ================================================= */
+
+@media (max-width: 700px) {
+
+  /* RESET MAIN GRID COMPLETELY */
+  .sf-main-grid {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 42px !important;
+    text-align: left !important;
+  }
+
+  /* FORCE ORDER (LIKE TEMPLATE) */
+  .sf-left {
+    order: 1;
+  }
+
+  .sf-column:nth-of-type(1) {
+    order: 2; /* Services */
+  }
+
+  .sf-column:nth-of-type(2) {
+    order: 3; /* Locations + Contact */
+  }
+
+  /* FULL WIDTH BLOCKS */
+  .sf-left,
+  .sf-column {
+    width: 100% !important;
+  }
+
+  /* TEXT ALIGNMENT */
+  .sf-left,
+  .sf-column,
+  .sf-column ul,
+  .sf-column p {
+    text-align: left !important;
+  }
+
+  /* SERVICES LIST */
+  .sf-column ul {
+    margin: 0;
+    padding: 0;
+  }
+
+  .sf-column li {
+    font-size: 15px;
+    margin-bottom: 12px;
+  }
+
+  /* CONTACT SPACING */
+  .sf-contact-title {
+    margin-top: 26px;
+  }
+
+  .sf-phone {
+    font-size: 16px;
+  }
+
+  /* CTA INPUTS */
+  .sf-left input,
+  .sf-cta-btn {
+    width: 100%;
+  }
+
+  /* BOTTOM */
+  .sf-bottom-grid {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 14px;
+    text-align: center;
+  }
+
+  .sf-scroll-btn {
+    margin: 12px auto;
+  }
+
+  .sf-socials {
+    text-align: center;
+  }
+}

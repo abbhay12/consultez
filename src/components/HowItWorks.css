@@ -1,0 +1,90 @@
+.how-section {
+  padding: 90px 8%;
+  background: #f4f5f4;
+  text-align: center;
+}
+
+.how-badge {
+  display: inline-block;
+  background: #c6df3c;
+  color: #0c2b23;
+  padding: 6px 16px;
+  border-radius: 20px;
+  font-size: 12px;
+  margin-bottom: 18px;
+}
+
+.how-title {
+  font-size: 36px;
+  color: #0c2b23;
+  margin-bottom: 50px;
+  line-height: 1.3;
+}
+
+.how-box {
+  max-width: 1100px;
+  margin: auto;
+  border: 1px dashed #cfcfcf;
+  border-radius: 12px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 40px;
+  padding: 40px;
+  background: #f7f7f7;
+}
+
+.how-card {
+  text-align: left;
+}
+
+.how-number {
+  font-size: 38px;
+  font-weight: 700;
+  color: #0c2b23;
+  display: block;
+  margin-bottom: 12px;
+}
+
+.how-card h4 {
+  font-size: 18px;
+  margin-bottom: 10px;
+  color: #0c2b23;
+}
+
+.how-card p {
+  font-size: 14px;
+  color: #666;
+  line-height: 1.6;
+}
+
+.how-footer {
+  margin-top: 30px;
+  font-size: 14px;
+  color: #333;
+}
+
+.how-footer a {
+  color: #0c2b23;
+  font-weight: 600;
+  text-decoration: underline;
+  margin-left: 5px;
+}
+
+/* ================= Responsive ================= */
+
+@media (max-width: 900px) {
+  .how-box {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .how-title {
+    font-size: 26px;
+  }
+
+  .how-box {
+    grid-template-columns: 1fr;
+    padding: 25px;
+  }
+}

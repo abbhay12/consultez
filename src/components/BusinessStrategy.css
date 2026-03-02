@@ -1,0 +1,133 @@
+.bs-section {
+  padding: 90px 6%;
+  background: #f5f6f6;
+}
+
+.bs-wrapper {
+  display: flex;
+  gap: 60px;
+  align-items: center;
+}
+
+/* LEFT IMAGE */
+
+.bs-image-box {
+  width: 45%;
+  position: relative;
+  transform: translateX(-80px);
+  opacity: 0;
+  transition: all 1s ease;
+}
+
+.bs-image-box.show {
+  transform: translateX(0);
+  opacity: 1;
+}
+
+.main-img {
+  width: 100%;
+  border-radius: 14px;
+  display: block;
+}
+
+/* STATS OVERLAY IMAGE */
+
+.stats-img {
+  position: absolute;
+  bottom: 50px;
+  right: -50px;
+  width: 230px;
+  background: #fff;
+  border-radius: 14px;
+  padding: 8px;
+  box-shadow: 0 20px 50px rgba(0,0,0,0.25);
+  animation: floatCard 4s ease-in-out infinite;
+}
+
+@keyframes floatCard {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(-15px); }
+  100% { transform: translateY(0); }
+}
+
+/* RIGHT CONTENT */
+
+.bs-content {
+  width: 55%;
+}
+
+.bs-badge {
+  background: #c6df3c;
+  padding: 6px 16px;
+  border-radius: 20px;
+  font-size: 12px;
+  display: inline-block;
+  margin-bottom: 16px;
+}
+
+.bs-content h2 {
+  font-size: 36px;
+  color: #0c2b23;
+  margin-bottom: 30px;
+}
+
+.bs-accordion {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.bs-item {
+  background: #eee;
+  padding: 18px 22px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.4s;
+}
+
+.bs-item.active {
+  background: #fff;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+.bs-title {
+  display: flex;
+  justify-content: space-between;
+  font-weight: 600;
+  color: #0c2b23;
+}
+
+.bs-desc {
+  margin-top: 10px;
+  font-size: 14px;
+  color: #666;
+  animation: fadeIn 0.4s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+  .bs-wrapper {
+    flex-direction: column;
+  }
+
+  .bs-image-box,
+  .bs-content {
+    width: 100%;
+  }
+
+  .stats-img {
+    right: 10px;
+    bottom: 20px;
+    width: 160px;
+  }
+
+  .bs-content h2 {
+    font-size: 28px;
+  }
+}

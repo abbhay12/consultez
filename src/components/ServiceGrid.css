@@ -1,0 +1,165 @@
+.sg-section {
+  padding: 80px 6%;
+  background: #fff;
+  padding-left: 130px;
+}
+
+.sg-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+}
+
+/* CARD */
+.sg-card {
+  text-align: center;
+  padding: 45px 30px;
+  border-radius: 14px;
+  background: #ffffff;
+  transition: all 0.45s ease;
+  cursor: pointer;
+  position: relative;
+  outline: none;
+  height: 440px;
+  width: 450px;
+}
+
+/* ICON */
+.sg-icon {
+  width: 80px;
+  height: 80px;
+  background: #c6df3c;
+  color: #0f2e2b;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  font-size: 30px;
+  margin: 0 auto 20px;
+  transition: all 0.45s ease;
+}
+
+.sg-card h3 {
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.sg-card p {
+  font-size: 13px;
+  color: #666;
+  line-height: 1.6;
+}
+
+.sg-card button {
+  margin-top: 20px;
+  padding: 10px 26px;
+  border-radius: 30px;
+  border: 1px solid #ddd;
+  background: transparent;
+  cursor: pointer;
+  transition: all 0.45s ease;
+}
+
+/* HOVER + TOUCH EFFECT */
+.sg-card:hover,
+.sg-card:focus {
+  background: #c6df3c;
+  transform: translateY(-12px) scale(1.03);
+  box-shadow: 0 25px 40px rgba(0, 0, 0, 0.15);
+}
+
+.sg-card:hover .sg-icon,
+.sg-card:focus .sg-icon {
+  background: #0f2e2b;
+  color: #c6df3c;
+  transform: rotate(360deg) scale(1.1);
+}
+
+.sg-card:hover p,
+.sg-card:focus p {
+  color: #222;
+}
+
+.sg-card:hover button,
+.sg-card:focus button {
+  background: #0f2e2b;
+  color: #fff;
+  border-color: #0f2e2b;
+}
+
+/* Responsive */
+
+@media (max-width: 900px) {
+  .sg-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 550px) {
+  .sg-container {
+    grid-template-columns: 1fr;
+  }
+}
+/* ================================================= */
+/* SERVICES GRID – MOBILE SAME TO SAME FIX */
+/* ================================================= */
+
+@media (max-width: 550px) {
+
+  /* REMOVE DESKTOP OFFSET */
+  .sg-section {
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+  }
+
+  /* CENTER CONTAINER */
+  .sg-container {
+    grid-template-columns: 1fr !important;
+    justify-items: center;
+    gap: 40px;
+  }
+
+  /* CARD – FULL WIDTH LIKE TEMPLATE */
+  .sg-card {
+    width: 140% !important;        /* key fix */
+    max-width: 360px !important;             /* same as template */
+    height: auto !important;      /* remove fixed height */
+    padding: 40px 26px;
+    transform: none !important;
+  }
+
+  /* ICON – SAME SIZE & POSITION */
+  .sg-icon {
+    width: 90px;
+    height: 90px;
+    font-size: 34px;
+    margin-bottom: 24px;
+  }
+
+  /* TITLE */
+  .sg-card h3 {
+    font-size: 20px;
+    margin-bottom: 12px;
+  }
+
+  /* TEXT */
+  .sg-card p {
+    font-size: 14px;
+    line-height: 1.7;
+  }
+
+  /* BUTTON */
+  .sg-card button {
+    margin-top: 26px;
+    padding: 12px 32px;
+    font-size: 14px;
+  }
+}
+@media (max-width: 550px) {
+
+  .sg-card {
+    width: 96% !important;     /* was 92% */
+    max-width: 600px !important;         /* was 360px */
+    padding: 42px 28px;
+  }
+
+}

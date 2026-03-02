@@ -1,0 +1,362 @@
+.bs-section {
+  position: relative;
+  background: #f6f7f7;
+  padding: 100px 6%;
+  overflow: hidden;
+}
+
+
+/* Background shape */
+
+.bs-bg-shape {
+  position: absolute;
+  left: -120px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 520px;
+  opacity: 0.25;
+  z-index: 0;
+  pointer-events: none;
+}
+.bs-section::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 45%;
+  height: 100%;
+  background: #153f3a;
+  z-index: 1;
+}
+
+
+.bs-wrapper {
+  max-width: 2000px;
+  margin: auto;
+  position: relative;
+  z-index: 2;
+}
+.bs-wrapper {
+  position: relative;
+  z-index: 2;
+}
+
+/* Header */
+
+.bs-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 60px;
+}
+
+.bs-badge {
+  background: #c6df3c;
+  padding: 6px 16px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+  display: inline-block;
+  margin-bottom: 15px;
+}
+
+.bs-header h2 {
+  font-size: 40px;
+  color: #060a0a;
+}
+
+.bs-btn {
+  background: #c6df3c;
+  border: none;
+  padding: 12px 26px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.bs-btn:hover {
+  transform: translateY(-3px);
+}
+
+/* Grid */
+
+.bs-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  
+}
+
+/* Card */
+
+.bs-card {
+  background: #051a17;
+  height: 400px;
+  display: flex;
+  border-radius: 16px;
+  overflow: hidden;
+  opacity: 0;
+  transform: translateY(60px) scale(0.95);
+  transition: all 0.8s ease;
+  -webkit-transform: translateY(60px) scale(0.95);
+  -moz-transform: translateY(60px) scale(0.95);
+  -ms-transform: translateY(60px) scale(0.95);
+  -o-transform: translateY(60px) scale(0.95);
+  -webkit-transition: all 0.8s ease;
+  -moz-transition: all 0.8s ease;
+  -ms-transition: all 0.8s ease;
+  -o-transition: all 0.8s ease;
+}
+
+.bs-card.bs-show {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+  -webkit-transform: translateY(0) scale(1);
+  -moz-transform: translateY(0) scale(1);
+  -ms-transform: translateY(0) scale(1);
+  -o-transform: translateY(0) scale(1);
+}
+
+.bs-card:hover {
+  transform: translateY(-10px) scale(1.02);
+  -webkit-transform: translateY(-10px) scale(1.02);
+  -moz-transform: translateY(-10px) scale(1.02);
+  -ms-transform: translateY(-10px) scale(1.02);
+  -o-transform: translateY(-10px) scale(1.02);
+}
+
+/* Image */
+
+.bs-img-box {
+  width: 55%;
+  overflow: hidden;
+}
+
+.bs-img-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.8s ease;
+  -webkit-transition: transform 0.8s ease;
+  -moz-transition: transform 0.8s ease;
+  -ms-transition: transform 0.8s ease;
+  -o-transition: transform 0.8s ease;
+}
+
+.bs-card:hover img {
+  transform: scale(1.4);
+  -webkit-transform: scale(1.4);
+  -moz-transform: scale(1.4);
+  -ms-transform: scale(1.4);
+  -o-transform: scale(1.4);
+}
+
+/* Info */
+
+.bs-info {
+  width: 47%;
+  padding: 28px;
+  color: white;
+  position: relative;
+}
+
+.bs-no {
+  color: #c6df3c;
+  font-weight: 700;
+}
+
+.bs-info h3 {
+  margin: 12px 0;
+}
+
+.bs-info p {
+  font-size: 14px;
+  color: #ccc;
+}
+
+.bs-arrow {
+  position: absolute;
+  bottom: 25px;
+  right: 25px;
+  background: #c6df3c;
+  width: 38px;
+  height: 38px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  color: black;
+  transition: 0.3s ease;
+  -webkit-transition: 0.3s ease;
+  -moz-transition: 0.3s ease;
+  -ms-transition: 0.3s ease;
+  -o-transition: 0.3s ease;
+}
+
+.bs-card:hover .bs-arrow {
+  transform: rotate(45deg);
+  -webkit-transform: rotate(45deg);
+  -moz-transform: rotate(45deg);
+  -ms-transform: rotate(45deg);
+  -o-transform: rotate(45deg);
+}
+
+/* Responsive */
+
+@media (max-width: 1000px) {
+  .bs-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .bs-bg-shape {
+    width: 380px;
+    left: -160px;
+  }
+}
+
+@media (max-width: 650px) {
+  .bs-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .bs-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+  }
+
+  .bs-card {
+    flex-direction: column;
+    height: auto;
+  }
+
+  .bs-img-box,
+  .bs-info {
+    width: 100%;
+  }
+
+  .bs-img-box {
+    height: 220px;
+  }
+
+  .bs-header h2 {
+    font-size: 28px;
+  }
+
+  .bs-bg-shape {
+    display: none;
+  }
+}
+/* ===============================
+   MOBILE TOUCH + NEW ANIMATION
+   =============================== */
+
+@media (max-width: 768px) {
+  .bs-grid {
+    display: flex;
+    gap: 18px;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch;
+    padding-bottom: 12px;
+  }
+
+  .bs-grid::-webkit-scrollbar {
+    display: none;
+  }
+
+  .bs-card {
+    min-width: 40%;
+    flex-shrink: 0;
+    scroll-snap-align: center;
+
+    /* NEW animation base */
+    opacity: 0.4;
+    transform: translateX(60px) scale(0.92);
+    transition: all 0.6s ease;
+  }
+
+  /* ACTIVE CARD */
+  .bs-card.bs-active {
+    opacity: 1;
+    transform: translateX(0) scale(1);
+  }
+
+  /* Keep layout SAME */
+  .bs-card {
+    flex-direction: row;
+    height: 500px;
+  }
+
+  .bs-info {
+    width: 150px!important;
+  }
+
+  .bs-img-box {
+    width: 50%;
+    height: auto;
+  }
+}
+/* =====================================================
+   MOBILE SAME-TO-SAME DESIGN + TOUCH SCROLL
+   DESKTOP NOT TOUCHED
+   ===================================================== */
+
+@media (max-width: 768px) {
+
+  /* horizontal swipe */
+  .bs-grid {
+    display: flex;
+    gap: 18px;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch;
+    padding-bottom: 12px;
+  }
+
+  .bs-grid::-webkit-scrollbar {
+    display: none;
+  }
+
+  /* card same layout: info left, image right */
+  .bs-card {
+    min-width: 100%;
+    flex-shrink: 0;
+    scroll-snap-align: center;
+
+    display: flex;
+    flex-direction: row;
+
+    /* NEW animation base (different from desktop) */
+    opacity: 0.45;
+    transform: scale(0.94);
+    transition: opacity 0.5s ease, transform 0.5s ease;
+  }
+
+  /* active card focus */
+  .bs-card.bs-show {
+    opacity: 1;
+    transform: scale(1);
+  }
+
+  /* same proportions like screenshot */
+  .bs-info {
+    width: 55%;
+    padding: 24px;
+  }
+
+  .bs-img-box {
+    width: 45%;
+    height: auto;
+  }
+
+  .bs-img-box img {
+    object-fit: cover;
+  }
+
+  /* arrow style stays premium */
+  .bs-arrow {
+    bottom: 18px;
+    right: 18px;
+  }
+}
+

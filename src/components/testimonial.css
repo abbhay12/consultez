@@ -1,0 +1,235 @@
+/* testimonial.css */
+
+.testimonial-section {
+  padding: 80px 5%;
+  background: #ffffff;
+  display: flex;
+  justify-content: center;
+}
+
+.testimonial-card {
+  width: 100%;
+  max-width: 1100px;
+  background: #fff;
+  border-radius: 20px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.08);
+  display: flex;
+  gap: 50px;
+  padding: 50px;
+  align-items: center;
+}
+
+/* LEFT */
+
+.testimonial-left {
+  min-width: 220px;
+  text-align: center;
+}
+
+.avatar-wrapper {
+  position: relative;
+  width: 160px;
+  height: 160px;
+  margin: auto;
+}
+
+.avatar-wrapper img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+.quote-badge {
+  position: absolute;
+  top: -5px;
+  right: -5px;
+  background: #c6df3c;
+  color: #0e3a35;
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.stars {
+  margin-top: 15px;
+  color: #ff9800;
+  font-size: 18px;
+}
+
+/* RIGHT */
+
+.testimonial-right {
+  flex: 1;
+  position: relative;
+}
+
+.testimonial-text {
+  font-size: 18px;
+  line-height: 1.7;
+  color: #444;
+  max-width: 650px;
+}
+
+.testimonial-right h4 {
+  margin-top: 25px;
+  font-size: 18px;
+  color: #111;
+}
+
+.testimonial-right h4 span {
+  color: #777;
+  font-weight: normal;
+}
+
+.nav-buttons {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  display: flex;
+  gap: 10px;
+}
+
+.nav-buttons button {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: none;
+  cursor: pointer;
+  font-size: 18px;
+  background: #f2f2f2;
+  transition: 0.3s;
+}
+
+.nav-buttons button:last-child {
+  background: #c6df3c;
+}
+
+.nav-buttons button:hover {
+  transform: scale(1.1);
+}
+
+
+/* ================================================= */
+/* MOBILE – FORCE SAME TO SAME TEMPLATE LAYOUT */
+/* ================================================= */
+
+@media (max-width: 600px) {
+
+  /* SECTION */
+  .testimonial-section {
+    padding: 60px 16px !important;
+  }
+
+  /* CARD */
+  .testimonial-card {
+    flex-direction: column !important;
+    padding: 50px 20px !important;
+    gap: 28px !important;
+    text-align: center !important;
+    border-radius: 22px !important;
+  }
+
+  /* LEFT */
+  .testimonial-left {
+    min-width: auto !important;
+    width: 100% !important;
+  }
+
+  /* AVATAR */
+  .avatar-wrapper {
+    width: 200px !important;
+    height: 200px !important;
+    margin: 120px auto !important;
+    
+  }
+
+  .avatar-wrapper img {
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: cover !important;
+    border-radius: 50% !important;
+  }
+
+  /* QUOTE BADGE */
+  .quote-badge {
+    width: 48px !important;
+    height: 48px !important;
+    font-size: 26px !important;
+    top: -8px !important;
+    right: -8px !important;
+  }
+
+  /* STARS – CENTER PILL */
+  .stars {
+    margin: 320px auto 0 !important;
+    font-size: 18px !important;
+    background: #f6f6f6 !important;
+    padding: 10px 22px !important;
+    border-radius: 30px !important;
+    display: inline-block !important;
+  }
+
+  /* RIGHT */
+  .testimonial-right {
+    width: 100% !important;
+    position: static !important;
+  }
+
+  .testimonial-text {
+    font-size: 16px !important;
+    line-height: 1.75 !important;
+    max-width: 100% !important;
+    margin: 0 auto !important;
+    text-align: center !important;
+  }
+
+  /* NAME */
+  .testimonial-right h4 {
+    margin-top: 26px !important;
+    font-size: 18px !important;
+    text-align: center !important;
+  }
+
+  .testimonial-right h4 span {
+    font-size: 15px !important;
+  }
+
+  /* NAV BUTTONS */
+  .nav-buttons {
+    position: static !important;
+    margin-top: 32px !important;
+    display: flex !important;
+    justify-content: center !important;
+    gap: 14px !important;
+  }
+
+  .nav-buttons button {
+    width: 46px !important;
+    height: 46px !important;
+    font-size: 18px !important;
+  }
+}
+/* ===================================== */
+/* FIX STAR POSITION – MOBILE ONLY */
+/* ===================================== */
+
+@media (max-width: 600px) {
+
+  .testimonial-left {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+  }
+
+  .stars {
+    margin: -115px auto 0 !important;
+    display: inline-flex !important;
+    justify-content: center !important;
+  }
+}
